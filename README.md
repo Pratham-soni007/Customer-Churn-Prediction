@@ -41,6 +41,7 @@ Models are evaluated using:
 ## 🌐 Streamlit Web Application
 An interactive web application is developed using Streamlit. Users can enter customer details and receive a prediction indicating whether the customer is likely to churn or stay.
 
+Live Working link->https://customer-churn-prediction-5zlxm3fxft6kw27sryttnb.streamlit.app/
 
 ```
 
